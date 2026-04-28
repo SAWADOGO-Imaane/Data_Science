@@ -1,18 +1,18 @@
-# 🏦 Projet Data Science : Classification et Clustering sur les Clients Bancaires
+# Projet Data Science : Classification et Clustering sur les Clients Bancaires
 
-## 📋 Description du Projet
+## Description du Projet
 
 Ce projet est une étude complète de **data science** portant sur le **marketing bancaire**. L'objectif principal est de prédire si un client va souscrire à un produit bancaire (dépôt à terme) en fonction de caractéristiques personnelles, comportementales et de données sur les campagnes marketing.
 
 ### Objectifs
-- 📊 **Exploration et analyse** des données des clients bancaires
-- 🎯 **Classification** : Prédire la souscription (oui/non)
-- 🔍 **Clustering** : Segmenter les clients en groupes homogènes
-- 📈 **Insights** : Identifier les facteurs influençant la décision de souscription
+- **Exploration et analyse** des données des clients bancaires
+- **Classification** : Prédire la souscription (oui/non)
+- **Clustering** : Segmenter les clients en groupes homogènes
+- **Insights** : Identifier les facteurs influençant la décision de souscription
 
 ---
 
-## 📁 Structure du Projet
+## Structure du Projet
 
 ```
 Projet Mme KIEMDE/
@@ -25,7 +25,7 @@ Projet Mme KIEMDE/
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 ### Source
 **Bank Marketing Dataset** - UCI Machine Learning Repository
@@ -45,7 +45,7 @@ Projet Mme KIEMDE/
 
 ---
 
-## 🔧 Technologies et Bibliothèques
+## Technologies et Bibliothèques
 
 - **Python** 3.8+
 - **Pandas** : Manipulation et analyse des données
@@ -63,7 +63,7 @@ pip install pandas numpy matplotlib seaborn scikit-learn jupyter
 
 ---
 
-## 🚀 Utilisation
+## Utilisation
 
 ### Prérequis
 1. Python 3.8 ou supérieur
@@ -86,26 +86,26 @@ pip install pandas numpy matplotlib seaborn scikit-learn jupyter
 
 ---
 
-## 📊 Contenu du Notebook
+## Contenu du Notebook
 
-### 1️⃣ Exploration des Données
+### 1. Exploration des Données
 - Chargement et aperçu du dataset
 - Identification des variables (numériques vs catégorielles)
 - Détection des valeurs manquantes
 - Statistiques descriptives
 
-### 2️⃣ Analyse Descriptive
+### 2. Analyse Descriptive
 - Distribution de la variable cible (souscription)
 - Analyse univariée et multivariée
 - Visualisations : histogrammes, boxplots, heatmaps
 
-### 3️⃣ Prétraitement des Données
+### 3. Prétraitement des Données
 - Encodage des variables catégorielles
 - Normalisation/Standardisation des variables numériques
 - Gestion des valeurs aberrantes
 - Traitement des déséquilibres de classe
 
-### 4️⃣ Modélisation (Classification)
+### 4. Modélisation (Classification)
 Modèles testés :
 - Régression Logistique
 - Arbres de Décision
@@ -113,12 +113,12 @@ Modèles testés :
 - SVM
 - Gradient Boosting
 
-### 5️⃣ Clustering
+### 5. Clustering
 - K-Means
 - Hiérarchique
 - Analyse des clusters
 
-### 6️⃣ Résultats et Interprétation
+### 6. Résultats et Interprétation
 - Métriques de performance (Accuracy, Precision, Recall, F1-Score, AUC-ROC)
 - Matrice de confusion
 - Importance des variables
@@ -126,7 +126,7 @@ Modèles testés :
 
 ---
 
-## 📈 Résultats Clés
+## Résultats Clés
 
 Les résultats détaillés et visualisations se trouvent dans le notebook. Les principaux insights incluent :
 - Identification des clients les plus susceptibles de souscrire
@@ -136,19 +136,19 @@ Les résultats détaillés et visualisations se trouvent dans le notebook. Les p
 
 ---
 
-## 👥 Auteur
+## Auteur
 
 **SAWADOGO Imaane**
 
 ---
 
-## 📄 Licence
+## Licence
 
 Ce projet est fourni à titre éducatif.
 
 ---
 
-## 🔗 Ressources Utiles
+## Ressources Utiles
 
 - [UCI Machine Learning Repository - Bank Marketing Dataset](https://archive.ics.uci.edu/dataset/222/bank+marketing)
 - [Scikit-learn Documentation](https://scikit-learn.org/)
@@ -156,7 +156,7 @@ Ce projet est fourni à titre éducatif.
 
 ---
 
-## 📝 Notes
+## Notes
 
 - Le dataset contient un **déséquilibre de classe** important (majorité de "non")
 - Les variables économiques ont un impact notable sur le taux de souscription
